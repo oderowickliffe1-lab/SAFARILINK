@@ -1,0 +1,6 @@
+{
+  "name": "African Travel Super App",
+  "description": "The central travel ecosystem for Africa, integrating flight booking, transport, cargo, and multi-agent AI assistant.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
